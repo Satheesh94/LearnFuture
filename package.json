@@ -1,0 +1,16 @@
+{
+  "name": "learn-future",
+  "version": "1.0.0",
+  "description": "Static learning site for software development and future skills",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --version"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.7"
+  },
+  "author": "",
+  "license": "MIT"
+}

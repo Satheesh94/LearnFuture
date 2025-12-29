@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Learn Future</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="/">Learn Future</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/courses.html">Courses</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Contact</h1>
+    <p>Questions, partnerships, or feedback — send a message.</p>
+
+    <form id="contact-form" method="post" action="/api/contact">
+      <label>Name <input name="name" required></label>
+      <label>Email <input name="email" type="email" required></label>
+      <label>Message <textarea name="message" rows="6" required></textarea></label>
+      <button type="submit">Send</button>
+    </form>
+    <p id="contact-msg" class="muted"></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Learn Future</p>
+    </div>
+  </footer>
+  <script src="/js/main.js"></script>
+</body>
+</html>
